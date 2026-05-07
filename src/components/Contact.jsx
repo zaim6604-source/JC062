@@ -1,5 +1,20 @@
 import { useState } from 'react';
-import { MapPin, Phone, Mail, Facebook, Instagram, Send, Loader2 } from 'lucide-react';
+import { MapPin, Phone, Mail, Send, Loader2 } from 'lucide-react';
+
+function FacebookIcon({ size = 18 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+    </svg>
+  );
+}
+function InstagramIcon({ size = 18 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+    </svg>
+  );
+}
 
 const gulfCountries = ['UAE', 'Saudi Arabia', 'Qatar', 'Oman'];
 
@@ -148,7 +163,7 @@ export default function Contact() {
                   className="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg transition-all duration-300 hover:-translate-y-1 group"
                   style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(201,168,76,0.15)' }}
                 >
-                  <Facebook size={18} className="text-[#C9A84C] group-hover:scale-110 transition-transform" />
+                  <FacebookIcon size={18} className="text-[#C9A84C] group-hover:scale-110 transition-transform" />
                   <span className="text-[rgba(248,244,238,0.7)] text-sm group-hover:text-white transition-colors">
                     Facebook
                   </span>
@@ -160,7 +175,7 @@ export default function Contact() {
                   className="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg transition-all duration-300 hover:-translate-y-1 group"
                   style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(201,168,76,0.15)' }}
                 >
-                  <Instagram size={18} className="text-[#C9A84C] group-hover:scale-110 transition-transform" />
+                  <InstagramIcon size={18} className="text-[#C9A84C] group-hover:scale-110 transition-transform" />
                   <span className="text-[rgba(248,244,238,0.7)] text-sm group-hover:text-white transition-colors">
                     Instagram
                   </span>

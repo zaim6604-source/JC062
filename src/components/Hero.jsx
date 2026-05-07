@@ -32,7 +32,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative pt-24 pb-12 min-h-screen flex items-center justify-center overflow-hidden"
     >
       {/* Background Image */}
       <div
@@ -155,14 +155,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Scroll Indicator */}
-      <button
-        onClick={scrollToOpportunities}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-[rgba(201,168,76,0.6)] hover:text-[#C9A84C] transition-colors"
-      >
-        <span className="text-xs tracking-[0.2em]" style={{ fontFamily: 'Cinzel, serif' }}>EXPLORE</span>
-        <ChevronDown size={20} className="animate-bounce" />
-      </button>
+     
 
       <style>{`
         @keyframes slideUp {
