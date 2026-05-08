@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, ArrowUp } from 'lucide-react';
+import { MapPin, Phone, Mail, ArrowUp, Briefcase, Globe2 } from 'lucide-react';
 
 function FacebookIcon({ size = 15 }) {
   return (
@@ -7,19 +7,12 @@ function FacebookIcon({ size = 15 }) {
     </svg>
   );
 }
-function InstagramIcon({ size = 15 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-    </svg>
-  );
-}
 
 const quickLinks = [
   { label: 'Home', id: 'home' },
-  { label: 'Opportunities', id: 'opportunities' },
+  { label: 'Journey', id: 'journey' },
   { label: 'Services', id: 'services' },
-  { label: 'Why Choose Us', id: 'why-us' },
+  { label: 'About', id: 'about' },
   { label: 'Contact', id: 'contact' },
 ];
 
@@ -29,57 +22,108 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative overflow-hidden" style={{ background: '#050810' }}>
-      {/* Top gold line */}
-      <div className="w-full h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(201,168,76,0.5), transparent)' }} />
+    <footer
+      className="relative overflow-hidden"
+      style={{
+        background:
+          'linear-gradient(180deg, #04070B 0%, #071019 50%, #04070B 100%)',
+      }}
+    >
+      {/* Decorative Glow */}
+      <div
+        className="absolute top-0 right-0 w-[420px] h-[420px] opacity-10"
+        style={{
+          background:
+            'radial-gradient(circle, rgba(59,130,246,0.5) 0%, transparent 70%)',
+        }}
+      />
 
-      <div className="max-w-7xl mx-auto px-6 pt-16 pb-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      {/* Top Border */}
+      <div
+        className="w-full h-px"
+        style={{
+          background:
+            'linear-gradient(90deg, transparent, rgba(59,130,246,0.5), transparent)',
+        }}
+      />
+
+      <div className="max-w-7xl mx-auto px-6 pt-16 pb-8 relative z-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
 
           {/* Brand */}
           <div className="lg:col-span-1">
-            <div className="mb-4">
-              <div className="text-2xl font-bold tracking-widest shimmer-text mb-1" style={{ fontFamily: 'Cinzel, serif' }}>
-                YAJ GULF
+            <div className="mb-5">
+              <div
+                className="text-3xl font-bold tracking-wide text-white mb-1"
+                style={{ fontFamily: 'Cinzel, serif' }}
+              >
+                Jamshaid
               </div>
-              <div className="text-xs tracking-[0.4em] text-[rgba(201,168,76,0.6)]" style={{ fontFamily: 'Cinzel, serif' }}>
-                OVERSEAS EMPLOYMENT PROMOTER
+
+              <div
+                className="text-sm tracking-[0.35em] text-blue-400 uppercase"
+                style={{ fontFamily: 'Cinzel, serif' }}
+              >
+                Corporation
               </div>
             </div>
-            <div className="w-12 h-0.5 mb-4" style={{ background: 'linear-gradient(90deg, #C9A84C, transparent)' }} />
-            <p className="text-[rgba(248,244,238,0.45)] text-sm leading-relaxed mb-5"
-              style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '1rem' }}>
-              Connecting Pakistani talent with premium Gulf opportunities through trusted, transparent, and professional overseas employment services.
+
+            <div
+              className="w-14 h-0.5 mb-5"
+              style={{
+                background:
+                  'linear-gradient(90deg, #3B82F6, transparent)',
+              }}
+            />
+
+            <p
+              className="text-[rgba(255,255,255,0.55)] text-sm leading-relaxed mb-6"
+              style={{
+                fontFamily: 'Cormorant Garamond, serif',
+                fontSize: '1.05rem',
+              }}
+            >
+              Delivering trusted overseas employment guidance, recruitment assistance,
+              and international career pathways with professionalism and integrity.
             </p>
+
             {/* Social */}
             <div className="flex gap-3">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(201,168,76,0.3)]"
-                style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(201,168,76,0.2)' }}>
-                <FacebookIcon size={15} className="text-[#C9A84C]" />
-              </a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(201,168,76,0.3)]"
-                style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(201,168,76,0.2)' }}>
-                <InstagramIcon size={15} className="text-[#C9A84C]" />
+              <a
+                href="https://www.facebook.com/p/Jamshaid-Corporation-100094361169889/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
+                style={{
+                  background: 'rgba(255,255,255,0.05)',
+                  border: '1px solid rgba(59,130,246,0.25)',
+                }}
+              >
+                <FacebookIcon size={16} className="text-blue-400" />
               </a>
             </div>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-[#C9A84C] text-xs tracking-widest mb-5" style={{ fontFamily: 'Cinzel, serif' }}>
-              QUICK LINKS
+            <h4
+              className="text-blue-400 text-xs tracking-[0.25em] mb-6"
+              style={{ fontFamily: 'Cinzel, serif' }}
+            >
+              NAVIGATION
             </h4>
+
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.id}>
                   <button
                     onClick={() => scrollTo(link.id)}
-                    className="text-[rgba(248,244,238,0.5)] text-sm hover:text-[#C9A84C] transition-colors flex items-center gap-2 group bg-transparent border-none outline-none cursor-pointer"
+                    className="text-[rgba(255,255,255,0.55)] text-sm hover:text-blue-400 transition-colors flex items-center gap-2 group bg-transparent border-none outline-none cursor-pointer"
                   >
-                    <div className="w-0 group-hover:w-3 h-px transition-all duration-300"
-                      style={{ background: '#C9A84C' }} />
+                    <div
+                      className="w-0 group-hover:w-3 h-px transition-all duration-300"
+                      style={{ background: '#3B82F6' }}
+                    />
                     {link.label}
                   </button>
                 </li>
@@ -87,83 +131,141 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Destinations */}
+          {/* Expertise */}
           <div>
-            <h4 className="text-[#C9A84C] text-xs tracking-widest mb-5" style={{ fontFamily: 'Cinzel, serif' }}>
-              GULF DESTINATIONS
+            <h4
+              className="text-blue-400 text-xs tracking-[0.25em] mb-6"
+              style={{ fontFamily: 'Cinzel, serif' }}
+            >
+              SPECIALIZED SERVICES
             </h4>
-            <ul className="space-y-3">
-              {['United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Sultanate of Oman'].map((d) => (
-                <li key={d}>
-                  <button
-                    onClick={() => document.getElementById('opportunities')?.scrollIntoView({ behavior: 'smooth' })}
-                    className="text-[rgba(248,244,238,0.5)] text-sm hover:text-[#C9A84C] transition-colors flex items-center gap-2 group bg-transparent border-none outline-none cursor-pointer"
-                  >
-                    <div className="w-0 group-hover:w-3 h-px transition-all duration-300"
-                      style={{ background: '#C9A84C' }} />
-                    {d}
-                  </button>
-                </li>
+
+            <div className="space-y-4">
+              {[
+                'Overseas Recruitment',
+                'Visa Assistance',
+                'Travel Documentation',
+                'International Placement',
+              ].map((item) => (
+                <div
+                  key={item}
+                  className="flex items-start gap-3 text-[rgba(255,255,255,0.55)] text-sm"
+                >
+                  <Briefcase
+                    size={14}
+                    className="text-blue-400 mt-0.5 flex-shrink-0"
+                  />
+                  <span>{item}</span>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
 
           {/* Contact */}
           <div>
-            <h4 className="text-[#C9A84C] text-xs tracking-widest mb-5" style={{ fontFamily: 'Cinzel, serif' }}>
-              CONTACT
+            <h4
+              className="text-blue-400 text-xs tracking-[0.25em] mb-6"
+              style={{ fontFamily: 'Cinzel, serif' }}
+            >
+              CONTACT DETAILS
             </h4>
-            <div className="space-y-4">
+
+            <div className="space-y-5">
+              {/* Address */}
               <div className="flex gap-3">
-                <MapPin size={14} className="text-[#C9A84C] mt-0.5 flex-shrink-0" />
-                <span className="text-[rgba(248,244,238,0.5)] text-sm leading-relaxed">
-                  786 Yaj Gulf Tower, Main Murree Road, Bhara Kahu, Islamabad
+                <MapPin
+                  size={15}
+                  className="text-blue-400 mt-1 flex-shrink-0"
+                />
+                <span className="text-[rgba(255,255,255,0.55)] text-sm leading-relaxed">
+                  Office No. 9, Khurshid Palace, 1st Floor,
+                  135 Kashmir Road, Rawalpindi
                 </span>
               </div>
+
+              {/* Phones */}
               <div className="flex gap-3">
-                <Phone size={14} className="text-[#C9A84C] flex-shrink-0 mt-0.5" />
+                <Phone
+                  size={15}
+                  className="text-blue-400 mt-1 flex-shrink-0"
+                />
+
                 <div>
-                  <a href="tel:+925123222202" className="block text-[rgba(248,244,238,0.5)] text-sm hover:text-[#C9A84C] transition-colors">
-                    +92 51-2322202
+                  <a
+                    href="tel:0515565470"
+                    className="block text-[rgba(255,255,255,0.55)] text-sm hover:text-blue-400 transition-colors"
+                  >
+                    051-5565470
                   </a>
-                  <a href="tel:+923398544444" className="block text-[rgba(248,244,238,0.5)] text-sm hover:text-[#C9A84C] transition-colors">
-                    +92 339-8544444
+
+                  <a
+                    href="tel:+923145142929"
+                    className="block text-[rgba(255,255,255,0.55)] text-sm hover:text-blue-400 transition-colors"
+                  >
+                    +92 314 5142929
                   </a>
                 </div>
               </div>
+
+              {/* Email */}
               <div className="flex gap-3">
-                <Mail size={14} className="text-[#C9A84C] flex-shrink-0 mt-0.5" />
-                <a href="mailto:yajgulf@gmail.com" className="text-[rgba(248,244,238,0.5)] text-sm hover:text-[#C9A84C] transition-colors">
-                  yajgulf@gmail.com
+                <Mail
+                  size={15}
+                  className="text-blue-400 mt-1 flex-shrink-0"
+                />
+
+                <a
+                  href="mailto:2929alirao@gmail.com"
+                  className="text-[rgba(255,255,255,0.55)] text-sm hover:text-blue-400 transition-colors break-all"
+                >
+                  2929alirao@gmail.com
                 </a>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Tagline */}
-        <div className="text-center py-8 border-t border-[rgba(201,168,76,0.1)]">
-          <p className="shimmer-text text-xl font-light mb-6 italic"
-            style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '1.4rem' }}>
-            "Elevating Careers Beyond Borders"
-          </p>
+        {/* Motivational Line */}
+        <div className="text-center py-8 border-t border-[rgba(59,130,246,0.12)]">
+          <div className="flex items-center justify-center gap-2 mb-4">
+            <Globe2 size={18} className="text-blue-400" />
+            <span
+              className="text-white italic text-xl"
+              style={{
+                fontFamily: 'Cormorant Garamond, serif',
+              }}
+            >
+              “Connecting Ambition with Global Opportunities”
+            </span>
+          </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-4 border-t border-[rgba(255,255,255,0.05)]">
-          <p className="text-[rgba(248,244,238,0.3)] text-xs text-center">
-            © {new Date().getFullYear()} Yaj Gulf OEP. All rights reserved.
+        {/* Bottom */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-5 border-t border-[rgba(255,255,255,0.05)]">
+          <p className="text-[rgba(255,255,255,0.28)] text-xs text-center">
+            © {new Date().getFullYear()} Jamshaid Corporation. All rights reserved.
           </p>
-          <p className="text-[rgba(248,244,238,0.2)] text-xs">
-            Overseas Employment Promoter — Islamabad, Pakistan
+
+          <p className="text-[rgba(255,255,255,0.2)] text-xs flex items-center gap-1">
+            <MapPin size={11} />
+            Rawalpindi, Punjab, Pakistan
           </p>
-          {/* Back to top */}
+
+          {/* Scroll Top */}
           <button
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="w-9 h-9 rounded-lg flex items-center justify-center hover:shadow-[0_0_15px_rgba(201,168,76,0.3)] transition-all hover:-translate-y-1"
-            style={{ background: 'rgba(201,168,76,0.1)', border: '1px solid rgba(201,168,76,0.3)' }}
+            onClick={() =>
+              window.scrollTo({
+                top: 0,
+                behavior: 'smooth',
+              })
+            }
+            className="w-10 h-10 rounded-xl flex items-center justify-center transition-all hover:-translate-y-1"
+            style={{
+              background: 'rgba(59,130,246,0.1)',
+              border: '1px solid rgba(59,130,246,0.3)',
+            }}
           >
-            <ArrowUp size={14} className="text-[#C9A84C]" />
+            <ArrowUp size={15} className="text-blue-400" />
           </button>
         </div>
       </div>

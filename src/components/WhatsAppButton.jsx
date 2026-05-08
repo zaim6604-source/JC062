@@ -13,7 +13,9 @@ function WAIcon({ size = 24 }) {
 export default function WhatsAppButton() {
   const [tooltip, setTooltip] = useState(true);
 
-  const waUrl = `https://wa.me/923398544444?text=${encodeURIComponent('Hello Yaj Gulf OEP, I am interested in overseas employment opportunities. Please guide me.')}`;
+  const waUrl = `https://wa.me/923145142929?text=${encodeURIComponent(
+    'Hello Jamshaid Corporation, I am interested in overseas job opportunities. Please share complete details.'
+  )}`;
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2">
@@ -22,39 +24,45 @@ export default function WhatsAppButton() {
         <div
           className="flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm text-white relative"
           style={{
-            background: 'rgba(8,12,16,0.9)',
-            border: '1px solid rgba(201,168,76,0.3)',
+            background: 'rgba(10,14,20,0.92)',
+            border: '1px solid rgba(59,130,246,0.25)',
             backdropFilter: 'blur(10px)',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.4)',
-            fontFamily: 'Cinzel, serif',
-            fontSize: '0.7rem',
-            letterSpacing: '0.08em',
+            boxShadow: '0 4px 20px rgba(0,0,0,0.45)',
+            fontFamily: 'Inter, sans-serif',
+            fontSize: '0.72rem',
+            letterSpacing: '0.05em',
           }}
         >
-          <span>Chat With Us</span>
+          <span>Need Job Assistance?</span>
+
           <button
             onClick={() => setTooltip(false)}
             className="text-[rgba(255,255,255,0.4)] hover:text-white transition-colors"
           >
             <X size={12} />
           </button>
+
           {/* Arrow */}
           <div
             className="absolute -bottom-1.5 right-8 w-3 h-3 rotate-45"
-            style={{ background: 'rgba(8,12,16,0.9)', borderRight: '1px solid rgba(201,168,76,0.3)', borderBottom: '1px solid rgba(201,168,76,0.3)' }}
+            style={{
+              background: 'rgba(10,14,20,0.92)',
+              borderRight: '1px solid rgba(59,130,246,0.25)',
+              borderBottom: '1px solid rgba(59,130,246,0.25)',
+            }}
           />
         </div>
       )}
 
-      {/* Button */}
+      {/* WhatsApp Button */}
       <a
         href={waUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="w-14 h-14 rounded-full flex items-center justify-center text-white transition-all duration-300 hover:scale-110 hover:shadow-[0_0_30px_rgba(37,211,102,0.5)]"
+        className="w-14 h-14 rounded-full flex items-center justify-center text-white transition-all duration-300 hover:scale-110 hover:shadow-[0_0_35px_rgba(37,211,102,0.45)]"
         style={{
           background: 'linear-gradient(135deg, #25D366, #128C7E)',
-          boxShadow: '0 4px 20px rgba(37,211,102,0.4)',
+          boxShadow: '0 4px 20px rgba(37,211,102,0.35)',
           animation: 'waPulse 2.5s ease-in-out infinite',
         }}
         onClick={() => setTooltip(false)}
@@ -64,8 +72,14 @@ export default function WhatsAppButton() {
 
       <style>{`
         @keyframes waPulse {
-          0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
-          50% { box-shadow: 0 4px 35px rgba(37,211,102,0.7), 0 0 0 8px rgba(37,211,102,0.1); }
+          0%, 100% {
+            box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+          }
+          50% {
+            box-shadow:
+              0 4px 35px rgba(37,211,102,0.65),
+              0 0 0 10px rgba(37,211,102,0.08);
+          }
         }
       `}</style>
     </div>
